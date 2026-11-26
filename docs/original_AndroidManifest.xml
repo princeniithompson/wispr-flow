@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:versionCode="186"
+  android:versionName="2.8.7"
+  android:compileSdkVersion="37"
+  android:compileSdkVersionCodename="17"
+  android:requiredSplitTypes="base__abi,base__density"
+  android:splitTypes=""
+  package="com.wispr.flowapp"
+  platformBuildVersionCode="37"
+  platformBuildVersionName="17">
+  <uses-sdk
+    android:minSdkVersion="33"
+    android:targetSdkVersion="37">
+  </uses-sdk>
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW">
+  </uses-permission>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.RECORD_AUDIO">
+  </uses-permission>
+  <uses-permission android:name="android.permission.INTERNET">
+  </uses-permission>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.VIBRATE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED">
+  </uses-permission>
+  <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE">
+  </uses-permission>
+  <uses-feature
+    android:name="android.hardware.sensor.accelerometer"
+    android:required="true">
+  </uses-feature>
+  <queries>
+    <package android:name="com.oneplus.security">
+    </package>
+    <package android:name="com.coloros.safecenter">
+    </package>
+    <package android:name="com.coloros.oppoguardelf">
+    </package>
+    <package android:name="com.oplus.battery">
+    </package>
+    <package android:name="com.oppo.safe">
+    </package>
+    <package android:name="com.miui.securitycenter">
+    </package>
+    <package android:name="com.miui.powerkeeper">
+    </package>
+    <package android:name="com.huawei.systemmanager">
+    </package>
+    <package android:name="com.iqoo.secure">
+    </package>
+    <package android:name="com.vivo.permissionmanager">
+    </package>
+    <package android:name="com.samsung.android.lool">
+    </package>
+    <package android:name="com.transsion.phonemanager">
+    </package>
+    <package android:name="com.itel.phonemaster">
+    </package>
+    <package android:name="com.transsion.security">
+    </package>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW">
+      </action>
+      <data android:scheme="http">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW">
+      </action>
+      <data android:scheme="https">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW">
+      </action>
+      <category android:name="android.intent.category.BROWSABLE">
+      </category>
+      <data android:scheme="https">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW">
+      </action>
+      <category android:name="android.intent.category.BROWSABLE">
+      </category>
+      <data android:scheme="http">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER">
+      </action>
+    </intent>
+    <package android:name="com.facebook.katana">
+    </package>
+    <package android:name="com.instagram.android">
+    </package>
+    <package android:name="com.facebook.lite">
+    </package>
+    <package android:name="com.samsung.android.mapsagent">
+    </package>
+  </queries>
+  <uses-permission android:name="android.permission.WAKE_LOCK">
+  </uses-permission>
+  <uses-permission android:name="com.android.vending.BILLING">
+  </uses-permission>
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE">
+  </uses-permission>
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID">
+  </uses-permission>
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION">
+  </uses-permission>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID">
+  </uses-permission>
+  <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO">
+  </uses-permission>
+  <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA">
+  </uses-permission>
+  <permission
+    android:name="com.wispr.flowapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    android:protectionLevel="0x2">
+  </permission>
+  <uses-permission android:name="com.wispr.flowapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION">
+  </uses-permission>
+  <application
+    android:theme="@style/Theme.FlowApp"
+    android:label="@string/app_name"
+    android:icon="@mipmap/ic_launcher"
+    android:name="com.pairip.application.Application"
+    android:allowBackup="true"
+    android:supportsRtl="true"
+    android:extractNativeLibs="false"
+    android:fullBackupContent="@xml/backup_rules"
+    android:networkSecurityConfig="@xml/network_security_config"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+    android:dataExtractionRules="@xml/data_extraction_rules"
+    android:enableOnBackInvokedCallback="true">
+    <activity
+      android:theme="@style/Theme.FlowApp"
+      android:name="com.wispr.flowapp.activity.MainActivity"
+      android:exported="true"
+      android:launchMode="2">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW">
+        </action>
+        <category android:name="android.intent.category.DEFAULT">
+        </category>
+        <category android:name="android.intent.category.BROWSABLE">
+        </category>
+        <data
+          android:scheme="wispr-flow"
+          android:host="auth"
+          android:pathPrefix="/google/success">
+        </data>
+        <data
+          android:scheme="wispr-flow"
+          android:host="auth"
+          android:pathPrefix="/microsoft/success">
+        </data>
+        <data
+          android:scheme="wispr-flow"
+          android:host="auth"
+          android:pathPrefix="/apple/success">
+        </data>
+        <data
+          android:scheme="wispr-flow"
+          android:host="auth"
+          android:pathPrefix="/sso/success">
+        </data>
+        <data
+          android:scheme="wispr-flow"
+          android:host="auth"
+          android:pathPrefix="/email/success">
+        </data>
+        <data android:path="/google/error">
+        </data>
+        <data android:path="/microsoft/error">
+        </data>
+        <data android:path="/apple/error">
+        </data>
+        <data android:path="/sso/error">
+        </data>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW">
+        </action>
+        <category android:name="android.intent.category.DEFAULT">
+        </category>
+        <category android:name="android.intent.category.BROWSABLE">
+        </category>
+        <data
+          android:scheme="wispr-flow"
+          android:host="open">
+        </data>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW">
+        </action>
+        <category android:name="android.intent.category.DEFAULT">
+        </category>
+        <category android:name="android.intent.category.BROWSABLE">
+        </category>
+        <data
+          android:scheme="wispr-flow"
+          android:host="linkedin"
+          android:pathPrefix="/connect">
+        </data>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN">
+        </action>
+        <category android:name="android.intent.category.LAUNCHER">
+        </category>
+      </intent-filter>
+    </activity>
+    <activity-alias
+      android:name="com.wispr.flowapp.activity.PlanPageEntryActivity"
+      android:exported="false"
+      android:targetActivity="com.wispr.flowapp.activity.MainActivity">
+    </activity-alias>
+    <activity
+      android:theme="@0x01030011"
+      android:name="com.wispr.flowapp.activity.SpeechPermissionActivity"
+      android:exported="false"
+      android:taskAffinity=".micpermissiongateway"
+      android:excludeFromRecents="true">
+    </activity>
+    <activity
+      android:theme="@style/Theme.FlowApp"
+      android:name="com.wispr.flowapp.activity.AccessibilitySettingsPipActivity"
+      android:exported="false"
+      android:taskAffinity=".pip"
+      android:excludeFromRecents="true"
+      android:launchMode="1"
+      android:configChanges="0xd80"
+      android:resizeableActivity="true"
+      android:supportsPictureInPicture="true">
+    </activity>
+    <activity
+      android:theme="@style/Theme.FlowApp"
+      android:name="com.wispr.flowapp.activity.AccessibilityShortcutInfoActivity"
+      android:exported="false"
+      android:launchMode="2">
+    </activity>
+    <activity
+      android:theme="@0x01030010"
+      android:name="com.wispr.flowapp.activity.PromptActivity"
+      android:exported="false"
+      android:taskAffinity=".micpermissionsheet"
+      android:excludeFromRecents="true"
+      android:launchMode="2"
+      android:noHistory="true">
+    </activity>
+    <activity
+      android:theme="@0x01030010"
+      android:name="com.wispr.flowapp.activity.WordLimitSheetActivity"
+      android:exported="false"
+      android:taskAffinity=".wordlimitsheet"
+      android:excludeFromRecents="true"
+      android:launchMode="2"
+      android:noHistory="true">
+    </activity>
+    <service
+      android:name="com.wispr.flowapp.service.FlowService"
+      android:enabled="true"
+      android:exported="false"
+      android:foregroundServiceType="0x40000080">
+      <property
+        android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+        android:value="overlay-ui-host: keeps the Wispr Flow bubble visible while RECORD_AUDIO is revoked to allow re-grant">
+      </property>
+    </service>
+    <service
+      android:name="com.wispr.flowapp.service.FlowAccessibilityService"
+      android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+      android:enabled="true"
+      android:exported="false"
+      android:process=":accessibility"
+      android:isAccessibilityTool="true">
+      <intent-filter>
+        <action android:name="android.accessibilityservice.AccessibilityService">
+        </action>
+      </intent-filter>
+      <meta-data
+        android:name="android.accessibilityservice"
+        android:resource="@xml/accessibility_service_config">
+      </meta-data>
+    </service>
+    <service
+      android:name="com.wispr.flowapp.service.AccessibilityBridgeService"
+      android:enabled="true"
+      android:exported="false"
+      android:process=":accessibility">
+    </service>
+    <service
+      android:name="com.wispr.flowapp.service.FlowRecoveryJobService"
+      android:permission="android.permission.BIND_JOB_SERVICE"
+      android:exported="false">
+    </service>
+    <service
+      android:name="com.wispr.flowapp.service.OnboardingService"
+      android:enabled="true"
+      android:exported="false">
+      <intent-filter>
+        <action android:name="com.wispr.flowapp.onboarding.ACTION_PERMISSION_GRANTED">
+        </action>
+        <data
+          android:scheme="flow-app"
+          android:host="onboard"
+          android:pathPrefix="/permission">
+        </data>
+      </intent-filter>
+    </service>
+    <service
+      android:name="com.wispr.flowapp.service.BatteryOptimizationMonitorService"
+      android:enabled="true"
+      android:exported="false">
+    </service>
+    <service
+      android:name="com.wispr.flowapp.service.MainServiceWatchdog"
+      android:enabled="true"
+      android:exported="false">
+    </service>
+    <receiver
+      android:name="com.wispr.flowapp.receiver.BootCompletedReceiver"
+      android:enabled="true"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED">
+        </action>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver
+      android:name="com.wispr.flowapp.receiver.ScreenUnlockReceiver"
+      android:enabled="false"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.USER_PRESENT">
+        </action>
+      </intent-filter>
+    </receiver>
+    <meta-data
+      android:name="io.sentry.dsn"
+      android:value="">
+    </meta-data>
+    <service
+      android:name="androidx.room.MultiInstanceInvalidationService"
+      android:exported="false"
+      android:directBootAware="true">
+    </service>
+    <activity
+      android:theme="@0x01030010"
+      android:name="io.customer.messagingpush.activity.NotificationClickReceiverActivity"
+      android:exported="true"
+      android:taskAffinity=""
+      android:excludeFromRecents="true"
+      android:launchMode="2"
+      android:noHistory="true">
+    </activity>
+    <service
+      android:name="io.customer.messagingpush.CustomerIOFirebaseMessagingService"
+      android:exported="false">
+      <intent-filter android:priority="-1">
+        <action android:name="com.google.firebase.MESSAGING_EVENT">
+        </action>
+      </intent-filter>
+    </service>
+    <receiver
+      android:name="io.customer.messagingpush.CustomerIOCloudMessagingReceiver"
+      android:permission="com.google.android.c2dm.permission.SEND"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE">
+        </action>
+      </intent-filter>
+    </receiver>
+    <activity
+      android:theme="@style/GistActivityTheme"
+      android:name="io.customer.messaginginapp.gist.presentation.GistModalActivity"
+      android:exported="false">
+    </activity>
+    <provider
+      android:name="androidx.startup.InitializationProvider"
+      android:exported="false"
+      android:authorities="com.wispr.flowapp.androidx-startup">
+      <meta-data
+        android:name="androidx.work.WorkManagerInitializer"
+        android:value="androidx.startup">
+      </meta-data>
+      <meta-data
+        android:name="io.github.jan.supabase.auth.SupabaseInitializer"
+        android:value="androidx.startup">
+      </meta-data>
+      <meta-data
+        android:name="androidx.emoji2.text.EmojiCompatInitializer"
+        android:value="androidx.startup">
+      </meta-data>
+      <meta-data
+        android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+        android:value="androidx.startup">
+      </meta-data>
+      <meta-data
+        android:name="okhttp3.internal.platform.PlatformInitializer"
+        android:value="androidx.startup">
+      </meta-data>
+      <meta-data
+        android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+        android:value="androidx.startup">
+      </meta-data>
+      <meta-data
+        android:name="com.russhwolf.settings.SettingsInitializer"
+        android:value="androidx.startup">
+      </meta-data>
+    </provider>
+    <service
+      android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+      android:enabled="@bool/enable_system_alarm_service_default"
+      android:exported="false"
+      android:directBootAware="false">
+    </service>
+    <service
+      android:name="androidx.work.impl.background.systemjob.SystemJobService"
+      android:permission="android.permission.BIND_JOB_SERVICE"
+      android:enabled="@bool/enable_system_job_service_default"
+      android:exported="true"
+      android:directBootAware="false">
+    </service>
+    <service
+      android:name="androidx.work.impl.foreground.SystemForegroundService"
+      android:enabled="@bool/enable_system_foreground_service_default"
+      android:exported="false"
+      android:directBootAware="false">
+    </service>
+    <receiver
+      android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+      android:enabled="true"
+      android:exported="false"
+      android:directBootAware="false">
+    </receiver>
+    <receiver
+      android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+      android:enabled="false"
+      android:exported="false"
+      android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED">
+        </action>
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver
+      android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+      android:enabled="false"
+      android:exported="false"
+      android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY">
+        </action>
+        <action android:name="android.intent.action.BATTERY_LOW">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver
+      android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+      android:enabled="false"
+      android:exported="false"
+      android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW">
+        </action>
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver
+      android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+      android:enabled="false"
+      android:exported="false"
+      android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver
+      android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+      android:enabled="false"
+      android:exported="false"
+      android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED">
+        </action>
+        <action android:name="android.intent.action.TIME_SET">
+        </action>
+        <action android:name="android.intent.action.TIMEZONE_CHANGED">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver
+      android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+      android:enabled="@bool/enable_system_alarm_service_default"
+      android:exported="false"
+      android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver
+      android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+      android:permission="android.permission.DUMP"
+      android:enabled="true"
+      android:exported="true"
+      android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS">
+        </action>
+      </intent-filter>
+    </receiver>
+    <activity
+      android:name="com.revenuecat.purchases.ui.revenuecatui.activity.PaywallActivity"
+      android:exported="false">
+    </activity>
+    <activity
+      android:theme="@0x01030006"
+      android:name="com.revenuecat.purchases.ui.revenuecatui.customercenter.CustomerCenterActivity"
+      android:exported="false">
+    </activity>
+    <activity
+      android:name="com.revenuecat.purchases.ui.revenuecatui.checkpoints.CheckpointWorkflowActivity"
+      android:exported="false">
+    </activity>
+    <activity
+      android:theme="@0x01030010"
+      android:name="com.revenuecat.purchases.amazon.purchasing.ProxyAmazonBillingActivity"
+      android:configChanges="0x5b0">
+    </activity>
+    <activity
+      android:theme="@0x01030226"
+      android:name="com.revenuecat.purchases.SimulatedStoreErrorDialogActivity"
+      android:excludeFromRecents="true"
+      android:configChanges="0x480">
+    </activity>
+    <provider
+      android:name="io.sentry.android.core.SentryInitProvider"
+      android:exported="false"
+      android:authorities="com.wispr.flowapp.SentryInitProvider">
+    </provider>
+    <provider
+      android:name="io.sentry.android.core.SentryPerformanceProvider"
+      android:exported="false"
+      android:authorities="com.wispr.flowapp.SentryPerformanceProvider"
+      android:initOrder="200">
+    </provider>
+    <meta-data
+      android:name="com.google.android.play.billingclient.version"
+      android:value="8.3.0">
+    </meta-data>
+    <activity
+      android:theme="@0x01030010"
+      android:name="com.android.billingclient.api.ProxyBillingActivity"
+      android:exported="false"
+      android:configChanges="0x5b0">
+    </activity>
+    <activity
+      android:theme="@0x01030010"
+      android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+      android:exported="false"
+      android:configChanges="0x5b0">
+    </activity>
+    <receiver
+      android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+      android:enabled="true"
+      android:exported="false">
+    </receiver>
+    <service
+      android:name="com.google.android.gms.measurement.AppMeasurementService"
+      android:enabled="true"
+      android:exported="false">
+    </service>
+    <service
+      android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+      android:permission="android.permission.BIND_JOB_SERVICE"
+      android:enabled="true"
+      android:exported="false">
+    </service>
+    <receiver
+      android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+      android:permission="com.google.android.c2dm.permission.SEND"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE">
+        </action>
+      </intent-filter>
+      <meta-data
+        android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+        android:value="true">
+      </meta-data>
+    </receiver>
+    <service
+      android:name="com.google.firebase.messaging.FirebaseMessagingService"
+      android:exported="false"
+      android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT">
+        </action>
+      </intent-filter>
+    </service>
+    <service
+      android:name="com.google.firebase.components.ComponentDiscoveryService"
+      android:exported="false"
+      android:directBootAware="true">
+      <meta-data
+        android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+        android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data
+        android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+        android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data
+        android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+        android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data
+        android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+        android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data
+        android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+        android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data
+        android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+        android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data
+        android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+        android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data
+        android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+        android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+    </service>
+    <activity
+      android:theme="@0x01030010"
+      android:name="com.google.android.gms.common.api.GoogleApiActivity"
+      android:exported="false">
+    </activity>
+    <provider
+      android:name="com.google.firebase.provider.FirebaseInitProvider"
+      android:exported="false"
+      android:authorities="com.wispr.flowapp.firebaseinitprovider"
+      android:initOrder="100"
+      android:directBootAware="true">
+    </provider>
+    <uses-library
+      android:name="android.ext.adservices"
+      android:required="false">
+    </uses-library>
+    <uses-library
+      android:name="androidx.window.extensions"
+      android:required="false">
+    </uses-library>
+    <uses-library
+      android:name="androidx.window.sidecar"
+      android:required="false">
+    </uses-library>
+    <meta-data
+      android:name="com.google.android.gms.version"
+      android:value="@integer/google_play_services_version">
+    </meta-data>
+    <receiver
+      android:name="androidx.profileinstaller.ProfileInstallReceiver"
+      android:permission="android.permission.DUMP"
+      android:enabled="true"
+      android:exported="true"
+      android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE">
+        </action>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE">
+        </action>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE">
+        </action>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION">
+        </action>
+      </intent-filter>
+    </receiver>
+    <service
+      android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+      android:exported="false">
+      <meta-data
+        android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+        android:value="cct">
+      </meta-data>
+    </service>
+    <service
+      android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+      android:permission="android.permission.BIND_JOB_SERVICE"
+      android:exported="false">
+    </service>
+    <receiver
+      android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+      android:exported="false">
+    </receiver>
+    <activity
+      android:theme="@style/Theme.PlayCore.Transparent"
+      android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+      android:exported="false"
+      android:stateNotNeeded="true">
+    </activity>
+    <meta-data
+      android:name="io.sentry.gradle-plugin-integrations"
+      android:value="AppStartInstrumentation,ComposeInstrumentation,DatabaseInstrumentation,FileIOInstrumentation,LogcatInstrumentation,OkHttpInstrumentation">
+    </meta-data>
+    <activity
+      android:name="com.pairip.licensecheck.LicenseActivity"
+      android:exported="false">
+    </activity>
+    <meta-data
+      android:name="com.android.vending.splits.required"
+      android:value="true">
+    </meta-data>
+    <meta-data
+      android:name="com.android.stamp.source"
+      android:value="https://play.google.com/store">
+    </meta-data>
+    <meta-data
+      android:name="com.android.stamp.type"
+      android:value="STAMP_TYPE_DISTRIBUTION_APK">
+    </meta-data>
+    <meta-data
+      android:name="com.android.vending.splits"
+      android:resource="@xml/splits0">
+    </meta-data>
+    <meta-data
+      android:name="com.android.vending.derived.apk.id"
+      android:value="2">
+    </meta-data>
+  </application>
+  <uses-permission android:name="com.android.vending.CHECK_LICENSE">
+  </uses-permission>
+</manifest>
